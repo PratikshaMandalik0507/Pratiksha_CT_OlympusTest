@@ -1,0 +1,5 @@
+C:\Projects\Publish\MultiThreadedProgramming.exe
+C:\Projects\Publish\MultiThreadedProgramming.dll
+C:\Projects\Publish\MultiThreadedProgramming.deps.json
+C:\Projects\Publish\MultiThreadedProgramming.runtimeconfig.json
+C:\Projects\Publish\MultiThreadedProgramming.pdb

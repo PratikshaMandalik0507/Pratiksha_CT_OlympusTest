@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\MultiThreadedProgramming\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|c:\\projects\\multithreadedprogramming\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|c:\\projects\\multithreadedprogramming\\logic_multithreadedprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|solutionrelative:logic_multithreadedprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|c:\\projects\\multithreadedprogramming\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|c:\\projects\\multithreadedprogramming\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61E33917-0ECF-499D-8E11-0A80F1A48D74}|MultiThreadedProgramming.csproj|solutionrelative:filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DockerFIle",
+              "DocumentMoniker": "C:\\Projects\\MultiThreadedProgramming\\DockerFIle",
+              "RelativeDocumentMoniker": "DockerFIle",
+              "ToolTip": "C:\\Projects\\MultiThreadedProgramming\\DockerFIle",
+              "RelativeToolTip": "DockerFIle",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-10T05:02:42.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileLogger.cs",
+              "DocumentMoniker": "C:\\Projects\\MultiThreadedProgramming\\FileLogger.cs",
+              "RelativeDocumentMoniker": "FileLogger.cs",
+              "ToolTip": "C:\\Projects\\MultiThreadedProgramming\\FileLogger.cs",
+              "RelativeToolTip": "FileLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:02:12.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Logic_MultiThreadedProgram.cs",
+              "DocumentMoniker": "C:\\Projects\\MultiThreadedProgramming\\Logic_MultiThreadedProgram.cs",
+              "RelativeDocumentMoniker": "Logic_MultiThreadedProgram.cs",
+              "ToolTip": "C:\\Projects\\MultiThreadedProgramming\\Logic_MultiThreadedProgram.cs",
+              "RelativeToolTip": "Logic_MultiThreadedProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:01:43.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects\\MultiThreadedProgramming\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Projects\\MultiThreadedProgramming\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T04:52:09.352Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

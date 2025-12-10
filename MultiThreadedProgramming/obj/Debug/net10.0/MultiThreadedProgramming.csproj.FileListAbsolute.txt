@@ -1,0 +1,14 @@
+C:\Projects\MultiThreadedProgramming\bin\Debug\net10.0\MultiThreadedProgramming.exe
+C:\Projects\MultiThreadedProgramming\bin\Debug\net10.0\MultiThreadedProgramming.deps.json
+C:\Projects\MultiThreadedProgramming\bin\Debug\net10.0\MultiThreadedProgramming.runtimeconfig.json
+C:\Projects\MultiThreadedProgramming\bin\Debug\net10.0\MultiThreadedProgramming.dll
+C:\Projects\MultiThreadedProgramming\bin\Debug\net10.0\MultiThreadedProgramming.pdb
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.AssemblyInfoInputs.cache
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.AssemblyInfo.cs
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.csproj.CoreCompileInputs.cache
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.dll
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\refint\MultiThreadedProgramming.dll
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.pdb
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\MultiThreadedProgramming.genruntimeconfig.cache
+C:\Projects\MultiThreadedProgramming\obj\Debug\net10.0\ref\MultiThreadedProgramming.dll
